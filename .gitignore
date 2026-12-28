@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+*.part
+seed.txt
+run-*/
+received/
+inbox/
+*.doc
+*.docx
+*.zip
+*.pdf
